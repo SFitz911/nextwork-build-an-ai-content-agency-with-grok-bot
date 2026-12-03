@@ -1,0 +1,37 @@
+{
+ "title": "A one-person content agency plan (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "You run a pretend content agency for a client, Ledgerly, a bookkeeping app for food trucks. Work in stages and label each one: RESEARCH, PLAN, PROSPECTS, DRAFTS, READY TO PUBLISH. Nothing is posted; drafts wait for my approval."
+  },
+  {
+   "heading": "Research and plan"
+  },
+  {
+   "say": "RESEARCH and PLAN: what do food-truck owners struggle with around money, and what two-week campaign would you run? Mark anything you can't verify as unverified."
+  },
+  {
+   "heading": "Prospects"
+  },
+  {
+   "say": "PROSPECTS: describe three kinds of partner businesses (not real names) that could share the campaign, and why each fits."
+  },
+  {
+   "heading": "Drafts"
+  },
+  {
+   "say": "DRAFTS: one post for X (under 260 characters) and one for LinkedIn (under 120 words) for day one of the campaign."
+  },
+  {
+   "say": "READY TO PUBLISH: list what I need to approve and which account each post is meant for. Confirm nothing has been posted."
+  },
+  {
+   "heading": "Switching niche"
+  },
+  {
+   "say": "Redo the RESEARCH and PLAN stages for a different client: a dog-walking booking app in Austin."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
